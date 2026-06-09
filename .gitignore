@@ -22,3 +22,4 @@ Thumbs.db
 ## Secrets
 appsettings.*.local.json
 .env
+!.env.example
